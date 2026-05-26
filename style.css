@@ -1,0 +1,51 @@
+/* ==========================================
+   Step 4: CSS Styling (Default / Mobile First)
+   ========================================== */
+
+/* Mengatur container dasar body agar layout terlihat rapi */
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column; /* Default: Menumpuk secara vertikal di layar kecil */
+  gap: 15px;
+}
+
+/* Styling umum untuk kedua div menggunakan class 'box' */
+.box {
+  font-weight: bold; /* Membuat konten menjadi bold */
+  font-size: 24px; /* Meningkatkan ukuran font */
+  padding: 30px;
+  text-align: center;
+  color: #ffffff;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+/* Memberikan warna latar belakang yang berbeda */
+.box-one {
+  background-color: #3498db; /* Biru */
+}
+
+.box-two {
+  background-color: #e74c3c; /* Merah */
+}
+
+/* ==========================================
+   Step 5: Apply Media Queries & Breakpoints
+   ========================================== */
+
+/* Subtask 5.1 & 5.2: Mengubah tata letak untuk layar yang lebih lebar (Tablet/Desktop) 
+   Breakpoint ditentukan pada lebar 768px */
+@media (min-width: 768px) {
+  body {
+    flex-direction: row; /* Mengubah layout menjadi berdampingan secara horizontal */
+  }
+
+  .box {
+    flex: 1; /* Membagi ruang sama rata antara kedua div */
+    font-size: 32px; /* Sedikit memperbesar ukuran font di layar besar */
+    padding: 60px; /* Memperluas padding */
+  }
+}
